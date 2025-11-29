@@ -1,0 +1,86 @@
+.create-post-container {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #fffaf0;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(93, 64, 55, 0.15);
+  text-align: center;
+  font-family: 'Caveat', cursive, sans-serif;
+  border: 1px solid #d7ccc8;
+  position: relative;
+}
+
+.create-post-container::before {
+  content: "";
+  position: absolute;
+  top: -5px;
+  left: -5px;
+  right: -5px;
+  bottom: -5px;
+  border: 1px dashed #d7ccc8;
+  border-radius: 12px;
+  pointer-events: none;
+}
+
+.create-post-container h2 {
+  font-size: 34px; /* Larger */
+  color: #6d4c41;
+  margin-bottom: 1.5rem;
+  font-weight: 800; /* Bolder */
+  text-shadow: 1px 1px 0px #d7ccc8;
+}
+
+video, canvas {
+  border-radius: 4px;
+  box-shadow: 0 4px 12px rgba(93, 64, 55, 0.15);
+  max-width: 100%;
+  margin-bottom: 1.2rem;
+  border: 1px solid #d7ccc8;
+}
+
+.caption-input {
+  width: 100%;
+  padding: 12px;
+  margin: 0.5rem 0;
+  font-size: 1.2rem; /* Larger */
+  border: 1px solid #d7ccc8;
+  border-radius: 4px;
+  background-color: #fffefc;
+  resize: none;
+  font-family: 'Caveat', cursive;
+  font-weight: 600; /* Bolder */
+}
+
+.upload-button {
+  padding: 12px 25px;
+  margin: 0.5rem;
+  background-color: #a5d6a7;
+  color: #2e7d32;
+  font-weight: 700; /* Bolder */
+  border: 2px solid #81c784;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: 'Caveat', cursive;
+  font-size: 1.1rem; /* Larger */
+}
+
+.upload-button:hover {
+  background-color: #81c784;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(129, 199, 132, 0.3);
+}
+
+@media (max-width: 600px) {
+  .create-post-container {
+    padding: 1.5rem;
+    margin: 1rem;
+  }
+
+  .upload-button {
+    display: block;
+    width: 100%;
+    margin: 0.5rem 0;
+  }
+}
