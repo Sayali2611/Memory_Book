@@ -52,7 +52,7 @@ const Click = ({ onClose, onUpload, currentUser }) => {
       formData.append("caption", caption);
       formData.append("user_id", currentUser.user_id);
 
-      await axios.post("http://localhost:3000/upload", formData, {
+      await axios.post("https://memory-book-backend.onrender.com/upload", formData, {
         headers: { "Content-Type": "multipart/form-data" },
         timeout: 30000,
       });

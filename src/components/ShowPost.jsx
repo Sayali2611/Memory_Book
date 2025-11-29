@@ -20,7 +20,7 @@ function ShowPost({ refreshTrigger, currentUser }) {
     
     setLoading(true);
     try {
-      const response = await axios.get(`http://localhost:3000/files?user_id=${currentUser.user_id}`);
+      const response = await axios.get(`https://memory-book-backend.onrender.com/files?user_id=${currentUser.user_id}`);
       setFiles(response.data);
     } catch (error) {
       console.error("Error fetching files", error);
@@ -31,7 +31,7 @@ function ShowPost({ refreshTrigger, currentUser }) {
 
   const handleDelete = (id) => {
     axios
-      .delete(`http://localhost:3000/delete/${id}`)
+      .delete(`https://memory-book-backend.onrender.com/delete/${id}`)
       .then(() => {
         fetchFiles();
       })

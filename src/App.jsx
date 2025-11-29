@@ -28,7 +28,7 @@ const App = () => {
   // Fetch posts and calculate stats
   useEffect(() => {
     if (currentUser?.user_id) {
-      fetch(`http://localhost:3000/files?user_id=${currentUser.user_id}`)
+      fetch(`https://memory-book-backend.onrender.com/files?user_id=${currentUser.user_id}`)
         .then(response => response.json())
         .then(data => {
           setPosts(data);

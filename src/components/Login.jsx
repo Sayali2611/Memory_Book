@@ -22,7 +22,7 @@ const Login = ({ onLogin, switchToSignup }) => {
     setLoading(true);
     
     try {
-      const response = await axios.post("http://localhost:3000/login", formData, {
+      const response = await axios.post("https://memory-book-backend.onrender.com/login", formData, {
         timeout: 10000 // 10 second timeout
       });
       setMessage(response.data.message);

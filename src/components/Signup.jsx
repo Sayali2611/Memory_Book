@@ -34,7 +34,7 @@ const Signup = ({ onLogin, switchToLogin }) => {
     setLoading(true);
 
     try {
-      const response = await axios.post("http://localhost:3000/signup", {
+      const response = await axios.post("https://memory-book-backend.onrender.com/signup", {
         username: formData.username,
         password: formData.password
       }, {
